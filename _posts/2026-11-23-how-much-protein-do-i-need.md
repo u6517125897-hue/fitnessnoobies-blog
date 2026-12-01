@@ -7,6 +7,7 @@ keywords: "how much protein do i need, protein for muscle gain, protein for weig
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-how-much-protein-do-i-need&mt=8"
 campaign: "nutrition"
 topic: "nutrition"
+author: "FitnessNoobies Team"
 pin_description: "How much protein do I need as a gym beginner? A simple rule: about 1.6 g per kg (0.7 g per lb) of body weight, split across 3-4 meals. Includes an easy chart by body weight, high protein breakfast ideas and snacks. Save this for your next grocery run."
 faq:
   - q: "How much protein do I need a day to build muscle?"
@@ -18,7 +19,19 @@ faq:
   - q: "What are easy ways to get more protein?"
     a: "Add a protein source to every meal and keep a few snacks like Greek yogurt or boiled eggs on hand. Swapping regular yogurt for Greek yogurt or skyr is an easy upgrade. Small changes across the day add up quickly."
 image: /assets/pins/how-much-protein-do-i-need-1.png
-pinned_manually: true   # pins were uploaded by hand; keep out of the Pinterest RSS feeds
+pins:
+  - image: /assets/pins/how-much-protein-do-i-need-1.png
+    title: "How Much Protein Do You Really Need?"
+    description: "How much protein do I need as a gym beginner? A simple rule: about 1.6 g per kg (0.7 g per lb) of body weight, split across 3-4 meals. Includes an easy chart by body weight, high protein breakfast ideas and snacks. Save this for your next grocery run."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/how-much-protein-do-i-need-2.png
+    title: "Easy High Protein Meals for Beginners"
+    description: "Wondering how much protein do I need and how to actually eat it? Here are easy high protein meals and snacks with rough protein amounts: eggs, Greek yogurt, tuna, tofu, lentils and more. No protein powder required, just normal food."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/how-much-protein-do-i-need-3.png
+    title: "Protein Made Simple: Save This Guide"
+    description: "Stop guessing. Learn how much protein do I need per day, how much protein per meal and simple ways to track macros without stress. A friendly, practical guide for gym beginners building muscle or losing weight."
+    feed: false   # already pinned by hand
 ---
 
 If you've just started going to the gym, protein comes up everywhere: shakes, bars, high protein labels on everything. So it's fair to ask: how much protein do I need, really? The honest answer is probably a bit more than you eat now, and a lot less complicated than the internet makes it sound.

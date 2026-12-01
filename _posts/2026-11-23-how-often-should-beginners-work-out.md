@@ -7,6 +7,7 @@ keywords: "how often should beginners work out, how many days a week to work out
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-how-often-should-beginners-work-out&mt=8"
 campaign: "workouts"
 topic: "workouts"
+author: "FitnessNoobies Team"
 pin_description: "How often should beginners work out? Less than you think. Here's why 2-4 days a week is plenty, how to pick your number, and three simple weekly gym splits (2-day, 3-day full body, 4-day upper/lower) you can start this week."
 faq:
   - q: "Is 3 days a week enough to build muscle as a beginner?"

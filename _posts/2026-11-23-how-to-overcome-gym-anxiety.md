@@ -7,6 +7,7 @@ keywords: "how to overcome gym anxiety, beginner gym anxiety, gym intimidation, 
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-how-to-overcome-gym-anxiety&mt=8"
 campaign: "download"
 topic: "beginner-tips"
+author: "FitnessNoobies Team"
 pin_description: "Nervous about the gym? Learn how to overcome gym anxiety with a simple night-before checklist, a short first-session workout, the quietest times to go, and small habits that build confidence over your first weeks."
 faq:
   - q: "Is it normal to feel anxious going to the gym?"

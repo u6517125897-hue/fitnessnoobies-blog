@@ -7,6 +7,7 @@ keywords: "what to eat before a workout, what to eat after a workout, pre workou
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-what-to-eat-before-a-workout&mt=8"
 campaign: "nutrition"
 topic: "nutrition"
+author: "FitnessNoobies Team"
 pin_description: "Wondering what to eat before a workout? Here are simple beginner meals and snacks for 2-3 hours or 30-60 minutes before training, plus easy post-workout meals with protein and carbs. No powders required. Save this for your next gym day."
 faq:
   - q: "What should I eat 30 minutes before a workout?"

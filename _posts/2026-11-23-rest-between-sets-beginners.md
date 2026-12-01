@@ -7,6 +7,7 @@ keywords: "how long to rest between sets, rest time between sets, rest timer, re
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-rest-between-sets-beginners&mt=8"
 campaign: "workouts"
 topic: "beginner-tips"
+author: "FitnessNoobies Team"
 pin_description: "Not sure how long to rest between sets at the gym? This beginner-friendly guide covers simple rest times for strength, muscle building and conditioning, signs you're resting too little or too long, and easy tips for sticking to a rest timer. Save this gym cheat sheet for your next workout."
 faq:
   - q: "Is 30 seconds rest between sets enough?"
@@ -18,7 +19,19 @@ faq:
   - q: "Does rest time matter for building muscle?"
     a: "Yes, mostly because it affects how well you perform your next set. Rest long enough to complete your reps with good form. For most beginners, 1–2 minutes is a solid range."
 image: /assets/pins/rest-between-sets-beginners-1.png
-pinned_manually: true   # pins were uploaded by hand; keep out of the Pinterest RSS feeds
+pins:
+  - image: /assets/pins/rest-between-sets-beginners-1.png
+    title: "How Long to Rest Between Sets (Beginner Guide)"
+    description: "Not sure how long to rest between sets at the gym? This beginner-friendly guide covers simple rest times for strength, muscle building and conditioning, signs you're resting too little or too long, and easy tips for sticking to a rest timer. Save this gym cheat sheet for your next workout."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/rest-between-sets-beginners-2.png
+    title: "Rest Time Cheat Sheet for Gym Beginners"
+    description: "60–120 seconds for most sets, 2–3 minutes for heavy squats and presses, 30–60 seconds for circuits. A simple rest-between-sets cheat sheet for beginner workouts, plus how to plan rest into your routine, use supersets and track your sets to see progress. Perfect for gym newbies."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/rest-between-sets-beginners-3.png
+    title: "Are You Resting Too Long Between Sets?"
+    description: "Rest between sets can make or break your workout. Learn the signs you're rushing your rest or dragging it out, how to use a rest timer, and what to do during rest to improve your form. Practical beginner gym tips for strength training, muscle building and shorter, more focused workouts."
+    feed: false   # already pinned by hand
 ---
 
 You finish a set, put the dumbbells down, and then what? Thirty seconds? Five minutes? Scrolling your phone until you forget which set you're on? Knowing how long to rest between sets is a small thing that makes a big difference. Rest too little and your next set falls apart. Rest too long and your workout drags on forever.

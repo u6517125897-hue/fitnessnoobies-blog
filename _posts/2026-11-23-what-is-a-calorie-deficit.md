@@ -7,6 +7,7 @@ keywords: "what is a calorie deficit, calorie deficit for beginners, how to lose
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-what-is-a-calorie-deficit&mt=8"
 campaign: "weight"
 topic: "weight-loss"
+author: "FitnessNoobies Team"
 pin_description: "What is a calorie deficit? It's just eating a little less energy than your body uses. This beginner guide explains maintenance calories, how big your deficit should be, and how to track progress calmly, with no crash diets."
 faq:
   - q: "How big should my calorie deficit be?"

@@ -10,8 +10,8 @@ layout: null
   <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml"/>
   {%- assign posts = site.posts | where: "topic", page.topic %}
   {%- for post in posts limit: 30 %}
-  {%- unless post.pinned_manually %}
   {%- for pin in post.pins %}
+  {%- unless pin.feed == false %}
   <item>
     <title>{{ pin.title | xml_escape }}</title>
     <link>{{ post.url | absolute_url }}</link>
@@ -21,8 +21,8 @@ layout: null
     <enclosure url="{{ pin.image | absolute_url }}" type="image/png" length="0"/>
     <media:content url="{{ pin.image | absolute_url }}" medium="image" type="image/png"/>
   </item>
-  {%- endfor %}
   {%- endunless %}
+  {%- endfor %}
   {%- endfor %}
 </channel>
 </rss>

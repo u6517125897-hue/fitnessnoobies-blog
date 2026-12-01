@@ -7,6 +7,7 @@ keywords: "full body workout for beginners, first time at the gym, gym routine f
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-full-body-workout-for-beginners&mt=8"
 campaign: "workouts"
 topic: "workouts"
+author: "FitnessNoobies Team"
 pin_description: "New to the gym? This full body workout for beginners uses just dumbbells and a bench: goblet squats, Romanian deadlifts, presses, rows and planks. Clear sets and reps, a 10-minute warm-up and simple tips on picking weights. Save it for your first session."
 faq:
   - q: "What is the best full body workout for beginners?"
@@ -18,7 +19,19 @@ faq:
   - q: "Should beginners use machines or free weights?"
     a: "Both are fine. Machines can feel easier to learn, while dumbbells also train balance and coordination. Use whatever feels comfortable and swap exercises if equipment is busy."
 image: /assets/pins/full-body-workout-for-beginners-1.png
-pinned_manually: true   # pins were uploaded by hand; keep out of the Pinterest RSS feeds
+pins:
+  - image: /assets/pins/full-body-workout-for-beginners-1.png
+    title: "Your First Gym Workout (Only 6 Moves)"
+    description: "New to the gym? This full body workout for beginners uses just dumbbells and a bench: goblet squats, Romanian deadlifts, presses, rows and planks. Clear sets and reps, a 10-minute warm-up and simple tips on picking weights. Save it for your first session."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/full-body-workout-for-beginners-2.png
+    title: "Beginner Full Body Workout: Save for Gym Day"
+    description: "A simple full body workout for beginners you can repeat 2-3 times a week. Learn how many sets and reps to do, how heavy to lift and how to add weight over time without stress. Perfect if gym anxiety has kept you away."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/full-body-workout-for-beginners-3.png
+    title: "No Clue What to Do at the Gym? Start Here"
+    description: "Walk in with a plan. This full body workout for beginners covers every major muscle in about 45 minutes, with form notes for each move and an easy progression plan. Friendly, practical and made for complete beginners."
+    feed: false   # already pinned by hand
 ---
 
 Your first time at the gym can feel like walking into a room where everyone knows the rules except you. Good news: you don't need a complicated plan. A simple full body workout for beginners, done two or three times a week, is one of the best ways to start. It trains every major muscle group, keeps sessions short and gives you lots of practice with the basic moves.

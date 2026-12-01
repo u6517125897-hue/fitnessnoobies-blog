@@ -7,6 +7,7 @@ keywords: "why does my weight fluctuate, daily weight fluctuations, water weight
 app_link: "https://apps.apple.com/app/apple-store/id6812446704?ct=blog-why-does-my-weight-fluctuate&mt=8"
 campaign: "weight"
 topic: "weight-loss"
+author: "FitnessNoobies Team"
 pin_description: "Why does my weight fluctuate so much? Water, salt, carbs, hard workouts and sleep can all move the scale by 1-4 lb a day. Learn the best time to weigh yourself and how to use a weekly average so one heavy morning doesn't ruin your day."
 faq:
   - q: "How much does weight fluctuate in a day?"
@@ -18,7 +19,19 @@ faq:
   - q: "Why does my weight fluctuate so much on a diet?"
     a: "When you change what you eat, your water and carb stores shift, which can cause bigger swings at first. Salty meals, big weekends and hard workouts add to it. Focus on your weekly average over several weeks rather than daily numbers."
 image: /assets/pins/why-does-my-weight-fluctuate-1.png
-pinned_manually: true   # pins were uploaded by hand; keep out of the Pinterest RSS feeds
+pins:
+  - image: /assets/pins/why-does-my-weight-fluctuate-1.png
+    title: "Scale Went Up Overnight? Read This First"
+    description: "Why does my weight fluctuate so much? Water, salt, carbs, hard workouts and sleep can all move the scale by 1-4 lb a day. Learn the best time to weigh yourself and how to use a weekly average so one heavy morning doesn't ruin your day."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/why-does-my-weight-fluctuate-2.png
+    title: "How to Read Your Weight Trend (Not One Day)"
+    description: "Stop judging single weigh-ins. This beginner guide explains why does my weight fluctuate day to day, how to calculate a weekly average and how to tell a real weight loss plateau from normal noise. Calm, practical and shame-free."
+    feed: false   # already pinned by hand
+  - image: /assets/pins/why-does-my-weight-fluctuate-3.png
+    title: "Daily Weight Ups and Downs Are Normal"
+    description: "If you keep asking why does my weight fluctuate, this guide is for you. Simple checklist for overnight jumps, how often to weigh yourself and what to focus on instead of the daily number. Save it for your next weigh-in."
+    feed: false   # already pinned by hand
 ---
 
 You weigh yourself on Monday and feel good. Tuesday morning, the number is up a whole kilo. You didn't eat a cake. You even trained. So why does my weight fluctuate like this? If you've asked that question, you're in good company. Day-to-day jumps are normal, and once you understand them, the scale gets a lot less scary.
