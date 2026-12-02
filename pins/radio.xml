@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pinterest auto-publish feed for Radio Maroc Live (free workout music). Static file, edited by hand.
+     Pinterest: Settings > Bulk create Pins > Auto-publish > add this feed URL and pick a board. -->
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>FitnessNoobies: Workout Music · Radio Maroc</title>
+  <link>https://u6517125897-hue.github.io/radio-maroc-live/</link>
+  <description>Free workout music: live Moroccan radio stations</description>
+  <atom:link href="https://u6517125897-hue.github.io/fitnessnoobies-blog/pins/radio.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Free Workout Music: 25 Live Moroccan Radio Stations</title>
+    <link>https://u6517125897-hue.github.io/radio-maroc-live/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=radio-pin-1</link>
+    <guid isPermaLink="false">radio-maroc-live-1</guid>
+    <pubDate>Tue, 02 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Need free workout music? Radio Maroc Live streams 25 Moroccan radio stations live: Hit Radio, Medi1, Radio Mars, Chada FM and more. No sign-up, no app needed. Hits for cardio, rap for lifting, chaabi for the cool-down. Save it for your next gym session.</description>
+    <enclosure url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-1.png" type="image/png" length="0"/>
+    <media:content url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-1.png" medium="image" type="image/png"/>
+  </item>
+  <item>
+    <title>Bored of Your Gym Playlist? Try Live Radio</title>
+    <link>https://u6517125897-hue.github.io/radio-maroc-live/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=radio-pin-2</link>
+    <guid isPermaLink="false">radio-maroc-live-2</guid>
+    <pubDate>Thu, 04 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Tired of the same gym playlist? Switch to live radio while you train: Moroccan hits, rap and urban, chaabi, tarab and Amazigh music, all free in your browser. Great background music for beginner gym sessions and home workouts.</description>
+    <enclosure url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-2.png" type="image/png" length="0"/>
+    <media:content url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-2.png" medium="image" type="image/png"/>
+  </item>
+  <item>
+    <title>Workout Music + a Simple Gym Plan for Beginners</title>
+    <link>https://u6517125897-hue.github.io/radio-maroc-live/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=radio-pin-3</link>
+    <guid isPermaLink="false">radio-maroc-live-3</guid>
+    <pubDate>Sat, 06 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Music on, plan ready: stream free live Moroccan radio while FitnessNoobies tells you exactly what to do, set by set, with a built-in rest timer. Simple workouts, meal and macro tracking and weight trend for gym beginners.</description>
+    <enclosure url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-3.png" type="image/png" length="0"/>
+    <media:content url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-3.png" medium="image" type="image/png"/>
+  </item>
+  <item>
+    <title>Radio marocaine en direct, gratuite | راديو مغربي مباشر</title>
+    <link>https://u6517125897-hue.github.io/radio-maroc-live/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=radio-pin-4</link>
+    <guid isPermaLink="false">radio-maroc-live-4</guid>
+    <pubDate>Mon, 08 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Écoutez la radio marocaine en direct et gratuitement : Hit Radio, Medi1, Radio Mars, Chada FM, Med Radio… 25 stations, sans inscription, sur mobile et PC. Idéal comme musique pour le sport. راديو مغربي مباشر.</description>
+    <enclosure url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-4.png" type="image/png" length="0"/>
+    <media:content url="https://u6517125897-hue.github.io/fitnessnoobies-blog/assets/pins/radio-maroc-live-4.png" medium="image" type="image/png"/>
+  </item>
+</channel>
+</rss>
