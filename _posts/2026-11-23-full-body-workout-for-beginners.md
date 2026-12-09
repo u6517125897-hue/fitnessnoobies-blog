@@ -32,6 +32,9 @@ pins:
     title: "No Clue What to Do at the Gym? Start Here"
     description: "Walk in with a plan. This full body workout for beginners covers every major muscle in about 45 minutes, with form notes for each move and an easy progression plan. Friendly, practical and made for complete beginners."
     feed: false   # already pinned by hand
+  - image: /assets/pins/full-body-workout-for-beginners-f1.png
+    title: "Your First Gym Workout (Only 6 Moves)"
+    description: "New to the gym? This full body workout for beginners uses just dumbbells and a bench: goblet squats, Romanian deadlifts, presses, rows and planks. Clear sets and reps, a 10-minute warm-up and simple tips on picking weights. Save it for your first session."
 ---
 
 Your first time at the gym can feel like walking into a room where everyone knows the rules except you. Good news: you don't need a complicated plan. A simple full body workout for beginners, done two or three times a week, is one of the best ways to start. It trains every major muscle group, keeps sessions short and gives you lots of practice with the basic moves.
