@@ -32,6 +32,9 @@ pins:
     title: "Protein Made Simple: Save This Guide"
     description: "Stop guessing. Learn how much protein do I need per day, how much protein per meal and simple ways to track macros without stress. A friendly, practical guide for gym beginners building muscle or losing weight."
     feed: false   # already pinned by hand
+  - image: /assets/pins/how-much-protein-do-i-need-f1.png
+    title: "How Much Protein Do You Really Need?"
+    description: "How much protein do I need as a gym beginner? A simple rule: about 1.6 g per kg (0.7 g per lb) of body weight, split across 3-4 meals. Includes an easy chart by body weight, high protein breakfast ideas and snacks. Save this for your next grocery run."
 ---
 
 If you've just started going to the gym, protein comes up everywhere: shakes, bars, high protein labels on everything. So it's fair to ask: how much protein do I need, really? The honest answer is probably a bit more than you eat now, and a lot less complicated than the internet makes it sound.
