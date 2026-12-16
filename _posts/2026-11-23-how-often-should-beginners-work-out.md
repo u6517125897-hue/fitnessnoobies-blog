@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/how-often-should-beginners-work-out-3.png
     title: "2, 3 or 4 Days? Pick Your Beginner Split"
     description: "Wondering how often should beginners work out? Start with the number of days you can hit even on a busy week. This guide breaks down three easy splits, sample exercises and a simple 6-week plan for gym beginners."
+  - image: /assets/pins/how-often-should-beginners-work-out-f1.png
+    title: "How Often Should Beginners Work Out?"
+    description: "How often should beginners work out? Less than you think. Here's why 2-4 days a week is plenty, how to pick your number, and three simple weekly gym splits (2-day, 3-day full body, 4-day upper/lower) you can start this week."
 ---
 
 New week, fresh start. If you've just joined a gym, or you're coming back after a long break, you've probably wondered how often should beginners work out. The honest answer is less than you might think. Most beginners do great with 2 to 4 strength sessions a week, as long as they keep showing up.

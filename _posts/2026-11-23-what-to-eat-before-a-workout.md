@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/what-to-eat-before-a-workout-3.png
     title: "Morning Workout? Eat This (or Don't)"
     description: "Training early? Learn what to eat before a workout in the morning, when skipping breakfast is fine, and the best simple meals to refuel afterwards. A relaxed, practical nutrition guide for gym beginners."
+  - image: /assets/pins/what-to-eat-before-a-workout-f1.png
+    title: "What to Eat Before & After the Gym"
+    description: "Wondering what to eat before a workout? Here are simple beginner meals and snacks for 2-3 hours or 30-60 minutes before training, plus easy post-workout meals with protein and carbs. No powders required. Save this for your next gym day."
 ---
 
 Planning to train after work and wondering what to eat before a workout? You're not alone. It's one of the most common beginner questions, and the answer is pretty relaxed. You don't need special powders or perfect timing. You need a bit of fuel before, a decent meal after, and a routine that fits your day.
