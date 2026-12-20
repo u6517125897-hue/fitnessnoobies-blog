@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/what-is-a-calorie-deficit-3.png
     title: "Stuck? The Beginner's Guide to Plateaus"
     description: "Scale not moving? Learn what is a calorie deficit, why daily weight jumps around, what a real plateau looks like, and the small adjustments that help. A friendly fat loss guide for beginners."
+  - image: /assets/pins/what-is-a-calorie-deficit-f1.png
+    title: "Calorie Deficit, Explained Simply"
+    description: "What is a calorie deficit? It's just eating a little less energy than your body uses. This beginner guide explains maintenance calories, how big your deficit should be, and how to track progress calmly, with no crash diets."
 ---
 
 If you've started reading about fat loss, you've probably seen one phrase over and over. So, what is a calorie deficit? It simply means eating a little less energy than your body uses. That's the core idea behind most weight loss for beginners, and it's much less scary than it sounds.

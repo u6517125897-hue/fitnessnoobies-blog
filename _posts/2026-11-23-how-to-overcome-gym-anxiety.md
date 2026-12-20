@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/how-to-overcome-gym-anxiety-3.png
     title: "Your First 4 Weeks at the Gym, Made Easy"
     description: "A calm week-by-week beginner gym plan, plus tips for going to the gym alone and feeling more confident each visit. Save this guide on how to overcome gym anxiety for the night before your next session."
+  - image: /assets/pins/how-to-overcome-gym-anxiety-f1.png
+    title: "Gym Anxiety? Read This Before Day One"
+    description: "Nervous about the gym? Learn how to overcome gym anxiety with a simple night-before checklist, a short first-session workout, the quietest times to go, and small habits that build confidence over your first weeks."
 ---
 
 It's evening, your gym bag might already be packed, and tomorrow feels a little big. If your stomach flips at the thought of walking into a gym, you're in good company. Learning how to overcome gym anxiety is one of the most common parts of starting out, and it usually gets easier faster than people expect.
