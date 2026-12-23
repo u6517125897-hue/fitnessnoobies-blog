@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/how-many-sets-and-reps-3.png
     title: "Sets, Reps and Weight Made Simple"
     description: "Confused by gym numbers? Learn how many sets and reps to do, what rep ranges mean, and how many reps to build muscle, explained simply for strength training beginners."
+  - image: /assets/pins/how-many-sets-and-reps-f1.png
+    title: "How Many Sets and Reps? The Beginner Answer"
+    description: "Not sure how many sets and reps to do at the gym? Start with 2-3 sets of 8-12 reps and leave a few reps in reserve. Includes a simple beginner workout plan and progressive overload for beginners, step by step."
 ---
 
 Most beginners do best with **2–3 sets of 8–12 reps** per exercise, using a weight that feels challenging but leaves about 2–3 clean reps in the tank. That's the simple answer to how many sets and reps you need in your first few months. It's enough work to build strength and practice good form, without leaving you too sore to come back.

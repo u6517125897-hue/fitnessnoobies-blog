@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/how-to-count-macros-3.png
     title: "Counting Macros Made Simple"
     description: "Counting calories vs macros, setting daily targets, and macro tracking for weight loss, all explained simply. A beginner guide to how to count macros without obsessing over every gram."
+  - image: /assets/pins/how-to-count-macros-f1.png
+    title: "How to Count Macros (Beginner Edition)"
+    description: "Learn how to count macros in 5 simple steps: set targets for protein, carbs and fat, log your meals, and adjust slowly. A friendly guide to macros for beginners and how to track macros without stress."
 ---
 
 To count macros, set a daily target for protein, carbs and fat, log what you eat, and compare your totals to those targets. That's really the core of how to count macros: a target, a log, and a quick check at the end of the day. You don't need to be perfect. Getting roughly close most days is what matters.
