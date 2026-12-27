@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/stay-motivated-to-work-out-3.png
     title: "5 Ways to Stay Consistent at the Gym"
     description: "A friendly guide to how to stay motivated to work out as a beginner. Covers how to stay consistent at the gym, a simple beginner workout plan, and how to start working out again after a break without overdoing it."
+  - image: /assets/pins/stay-motivated-to-work-out-f1.png
+    title: "How to Stay Motivated to Work Out"
+    description: "Struggling with how to stay motivated to work out? This beginner guide shares small fitness goals, a simple workout schedule for beginners and easy ways to track workout progress so you keep showing up, even on low-energy days."
 ---
 
 If you're wondering how to stay motivated to work out, here's the honest answer: don't count on motivation alone. Keep your workouts small, put them on your calendar like appointments, and track your progress so you can see it adding up. Motivation usually shows up after you start, not before.

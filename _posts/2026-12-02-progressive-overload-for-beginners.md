@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/progressive-overload-for-beginners-3.png
     title: "Get Stronger Every Week, One Rep at a Time"
     description: "A friendly guide to progressive overload for beginners: what it is, how much weight to start with, how many reps to build muscle, and why a simple workout log for beginners makes progress easy to see."
+  - image: /assets/pins/progressive-overload-for-beginners-f1.png
+    title: "Progressive Overload, Made Simple"
+    description: "Progressive overload for beginners in plain English: add a rep, then a little weight, and repeat. Learn the double progression method, when to increase weight at the gym, and how to get stronger at the gym without guessing."
 ---
 
 Progressive overload for beginners simply means doing a little more over time: one more rep, a slightly heavier weight, or one extra set. Your body adapts to what you ask of it, so small, steady increases are how you keep getting stronger. The easiest way to start: pick a rep range, reach the top of it with good form, then add a small amount of weight.
