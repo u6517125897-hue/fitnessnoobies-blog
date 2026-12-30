@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/meal-prep-for-beginners-3.png
     title: "3 Easy Meal Prep Ideas for Busy Weeks"
     description: "Burrito bowls, turkey pasta bake and teriyaki bowls: simple meal prep for beginners that doubles as healthy lunch ideas for work. Includes tips for meal prep for weight loss and an easy way to track macros."
+  - image: /assets/pins/meal-prep-for-beginners-f1.png
+    title: "Meal Prep for Beginners: The 1-1-2 Formula"
+    description: "Meal prep for beginners doesn't need fancy recipes. Pick one protein, one carb and two veggies, cook once on Sunday, and you're set. Easy meal prep ideas, high protein meal prep combos and tips on how long meal prep lasts."
 ---
 
 Meal prep for beginners is simpler than it looks: pick one protein, one carb and two vegetables, cook them in one batch on a Sunday, and portion them into containers for the next 3–4 days. That's it. You don't need fancy recipes or a whole week of the same chicken and rice. Start with lunches only, then add more once it feels easy.

@@ -29,6 +29,9 @@ pins:
   - image: /assets/pins/how-to-warm-up-before-lifting-3.png
     title: "Stop Skipping Your Warm-Up: Beginner Guide"
     description: "How long should a warm up be, and should you stretch first? This beginner guide explains how to warm up before lifting, why static stretching before lifting can wait until later, and how to fit it into your gym routine for beginners."
+  - image: /assets/pins/how-to-warm-up-before-lifting-f1.png
+    title: "How to Warm Up Before Lifting (10 Minutes)"
+    description: "Not sure how to warm up before lifting? This simple 10-minute beginner routine covers easy cardio, dynamic stretching before workout sets and warm up sets for your first exercise. Save it for your next beginner gym workout."
 ---
 
 Here's how to warm up before lifting: do 5 minutes of easy cardio, then 3–5 minutes of dynamic movements, then 2–3 lighter warm-up sets of your first exercise. That's about 10 minutes. You'll feel warmer and looser, and your first working set will feel more in control.
